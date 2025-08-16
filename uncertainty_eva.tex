@@ -1,0 +1,109 @@
+\documentclass[article]{NorfeNote}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{caption}
+
+% 设置自动换行的表格列
+\captionsetup{font=small, labelfont=bf, width=0.9\textwidth}
+% 定义居中对齐的列类型
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}} % 居中对齐列
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}} % 左对齐列
+
+\usepackage{graphicx} % 用于插入图像
+\usepackage{fontspec}
+\usepackage{xeCJK}
+
+
+% 设置中文字体
+\setCJKmainfont{SimSun} % 宋体，你可以替换为其他字体
+
+\title{基于蒙特卡洛模拟的惠更斯电桥不确定度评估的研究}
+\author{作者姓名}
+%\date{\today}%
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+不确定度评估
+\end{abstract}
+
+\section{引言}
+
+不确定度是实验结果分散分散性的评度。它反映了测量结果的可靠性和准确性。
+不确定度评估作为实验中基本技术，不仅是实验课程的重点内容，同时对于提高同学的科学素养、
+培养批判性思维以及提高同学实验设计能力都具有重要意义。
+根据国家标准化委员会给出实验结果的不确定度评估手册，
+对同学正确理解测量的过程的不确定性起着重要作用。对于
+首次接触相关内容的同学来说，从掌握和理解上都存在很大困难。本文以惠更斯电桥实验为例，比较对两种方法的的原理、处理过程以及结果进行了分析
+传统的评估方法是基于统计分析方法的GUM法
+对于确保实验结果的可靠性和有效性至关重要。
+本文以惠更斯电桥实验为例，比较对两种方法的的原理、处理过程以及结果进行了分析
+探讨了如何使用蒙特卡洛方法进行不确定度评估。\cite{xinghuaZhang2013Effects}
+
+
+\section{数学公式}
+XeLaTeX 非常适合排版数学公式。例如，勾股定理可以表示为：
+$
+R_x=\sqrt{R_s^2+R_l^2}
+$
+
+
+你也可以在行内嵌入公式，例如 $\int_{0}^{\infty} x^2 dx$。
+
+\section{列表}
+列表在组织信息时非常有用。XeLaTeX 支持无序列表和有序列表。
+
+\subsection{无序列表}
+\begin{itemize}
+    \item 项目1
+    \item 项目2
+    \item 项目3
+\end{itemize}
+
+\subsection{有序列表}
+\begin{enumerate}
+    \item 项目1
+    \item 项目2
+    \item 项目3
+\end{enumerate}
+
+\section{表格}
+表格可以用来清晰地组织和展示数据。
+
+\begin{table}[!ht]
+\centering
+\begin{tabular}{|c|c|c|}
+\hline
+标题1 & 标题2 & 标题3 \\
+\hline
+内容1 & 内容2 & 内容3 \\
+内容4 & 内容5 & 内容6 \\
+\hline
+\end{tabular}
+\caption{这是一个示例表格}
+\label{tab:example}
+\end{table}
+
+\section{插入图片}
+你可以使用 \texttt{graphicx} 宏包来插入图片。
+
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=0.5\textwidth]{picture/pic1.png}
+\caption{这是一个示例图片}
+\label{fig:example}
+\end{figure}
+
+
+
+
+\section{结论}
+这是文章的结论部分。XeLaTeX 是一个功能强大的工具，特别适合需要复杂排版的文档。
+\clearpage
+
+\bibliographystyle{plain}
+\bibliography{Reference/ref} % 导入lib，ref为“ref.lib"的文件名
+\end{document}
